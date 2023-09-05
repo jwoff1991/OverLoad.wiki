@@ -99,9 +99,9 @@ Logged in users can view their reading list.
 ## Future Implementation/Bonus Features
 Likes
 Logged in users can like and unlike posts
-Bonus Features
+
 AWS Implementation
-When submitting a post, logged in users can upload image files of approved file extensions.
+Logged in users can upload profile image files of approved file extensions.
 Search
 Logged in users can search other user's profiles and view them.
 Footer
