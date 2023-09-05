@@ -52,14 +52,13 @@ I can add comments to the article.
 ### Updating articles
 As a logged in user, I want to be able to edit my articles by clicking an Edit button associated with the article on the article details page or my articles page.
 When I'm on the /articles/:id, or /users/:id/articles pages:
-I can click "Edit" to make permanent changes to articles I have posted.
-So that I can fix any errors I make in my articles.
+I can click "Edit" to make permanent changes to articles I have posted so I can make updates to the article if anything changes.
 
 ### Deleting articles
 As a logged in user, I want to be able to delete my articles by clicking a Delete button associated with the FauxTweet on the article details page or my articles page
-When I'm on the /articles/:id, or /users/:id/articlespages:
-I can click "Delete" to permanently delete a articlesI have posted.
-So that when I realize I shouldn't have publicly said something, I can easily remove it.
+When I'm on the /articles/:id, or /users/:id/articles pages:
+I can click "Delete" to permanently delete a articles I have posted in case I need to start fresh.
+
 
 
 ## 2. Comments
