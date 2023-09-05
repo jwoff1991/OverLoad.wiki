@@ -39,7 +39,7 @@ Edits a current article
 DELETE/api/articles/:id
 Deletes the current article
 
-### Articles
+### Comments
 GET /api/articles/:id/comments
 Returns the comment information for one article
 
