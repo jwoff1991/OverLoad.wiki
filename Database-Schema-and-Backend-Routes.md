@@ -50,7 +50,7 @@ PUT /api/articles/:id/comments/:id
 Edits a current comment
 
 DELETE /api/articles/:id/comments/:id
-Deletes the current article
+Deletes the current comment
 
 ### FOLLOWS
 GET api/user/:userid/follows
