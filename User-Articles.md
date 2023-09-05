@@ -35,15 +35,15 @@ So that I can easily log out to keep my information secure.
 As a logged in user, I want to be able to post new Articles.
 When I'm on the /new-article page:
 I can write and submit a new article.
-So that I can share my thoughts and memes with my friends.
+
 
 ### Viewing Articles
 As a logged in or logged out user, I want to be able to view a selection of the most recent Articles.
 
 When I'm on the /articles page:
 I can view the ten most recently posted articles.
-So that I can read and interact with the thoughts and memes of my friends.
-As a logged in or logged out user, I want to be able to view a specific articles and its associated article comments and FauxLikes.
+So that I can read and interact with the thoughts.
+As a logged in or logged out user, I want to be able to view a specific articles and its associated article comments.
 
 When I'm on the /articles/:id page:
 I can view the content of the articles, as well as the associated comments.
