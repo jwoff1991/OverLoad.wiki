@@ -1,5 +1,5 @@
 ## Database Schema
-<img width="620" alt="image" src="https://github.com/jwoff1991/OverLoad/assets/129722365/c2281b3d-f858-44ee-bd53-8b7c116a4565">
+<img width="572" alt="image" src="https://github.com/jwoff1991/OverLoad/assets/129722365/60d4d9dc-b579-474a-a0f0-8041aa7509fe">
 
 
 ## Backend Routes
