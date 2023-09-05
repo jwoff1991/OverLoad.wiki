@@ -76,14 +76,13 @@ I can view all posted comments.
 ### Updating Comments
 As a logged in user, I want to be able to edit my comments by clicking an Edit button associated with the comment.
 When I'm on the /articles/:id, or /users/:id/articles pages:
-I can click "Edit" to make permanent changes to comments that I have posted.
-So that I can fix any errors I make in my comments.
+I can click "Edit" to make permanent changes to comments that I have posted in case of typos or other corrections.
 
 ### Deleting Comments
 As a logged in user, I want to be able to delete my comments by clicking a Delete button associated with the comment.
-When I'm on the /articles/:id, or /users/:id/articlespages:
+When I'm on the /articles/:id, or /users/:id/articles pages:
 I can click "Delete" to permanently delete a Comment I have posted.
-So that when I realize I shouldn't have publicly said something, I can easily remove it.
+
 
 
 ## 3. Following
