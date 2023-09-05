@@ -96,12 +96,12 @@ Logged in users can view their followers and who they follow.
 Logged in users can add to and remove from their reading list.
 Logged in users can view their reading list.
 
-## Future Implementation
-4. Likes
+## Future Implementation/Bonus Features
+Likes
 Logged in users can like and unlike posts
 Bonus Features
-5. AWS Implementation
+AWS Implementation
 When submitting a post, logged in users can upload image files of approved file extensions.
-6. Search
+Search
 Logged in users can search other user's profiles and view them.
 Footer
